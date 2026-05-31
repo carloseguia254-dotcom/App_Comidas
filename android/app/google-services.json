@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630057203111",
+    "project_id": "app-comida-8fb22",
+    "storage_bucket": "app-comida-8fb22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630057203111:android:0c6f31b931bc92daf83282",
+        "android_client_info": {
+          "package_name": "com.mycompany.appcomida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVdi0yHl_vnUo2G3f9MyGXr4Jysyv7aT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
